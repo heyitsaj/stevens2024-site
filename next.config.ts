@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  transpilePackages: [
+    'react-tsparticles',
+    'tsparticles',
+    'tsparticles-engine'
+  ],
+  experimental: {
+    optimizePackageImports: ['react-tsparticles', 'tsparticles']
+  }
 };
 
 export default nextConfig;
